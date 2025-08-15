@@ -1,0 +1,9 @@
+project-folder/
+│
+├── app.py # Flask backend application
+├── templates/
+│ ├── home.html # Login/Enrollment form
+│ ├── login_page.html # Success page
+
+
+## This Is Simple Login Page
